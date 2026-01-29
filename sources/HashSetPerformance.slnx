@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HashSetPerformance.Runner/HashSetPerformance.Runner.csproj" />
+  <Project Path="HashSetPerformanceDemo/HashSetPerformance.csproj" />
+</Solution>
